@@ -1,0 +1,10 @@
+{
+    "products": [
+        {
+            "name": "Laptop",
+            "price": 45000.0,
+            "quantity": 30
+        }
+    ],
+    "earnings": 0.0
+}
